@@ -1,0 +1,66 @@
+---
+layout: base.njk
+permalink: /
+---
+<nav class="top" data-top>
+  <a class="logo" href="#home">{{ site.title | upper }}</a>
+  <a class="btn" href="#talk">{{ hero.button | upper }}</a>
+</nav>
+
+<header class="hero" id="home">
+  <img src="{{ hero.image }}" alt="{{ hero.image_alt }}" loading="eager" fetchpriority="high" sizes="100vw">
+  <div class="wrap">
+    <p class="practice">{{ hero.practice }}</p>
+    <h1>{{ hero.title }}</h1>
+  </div>
+</header>
+
+<main id="main">
+  <section class="intro"><div class="wrap">
+    <p class="lead">{{ intro.lead | smart }}</p>
+    <div class="intro__two">
+      {% for p in intro.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+    </div>
+  </div></section>
+
+  {% set roman = ["I","II","III","IV","V","VI","VII","VIII","IX","X"] %}
+  {% for s in sections.sections %}
+  <section class="sec{% if loop.index is even %} alt{% endif %}"><div class="wrap ed">
+    <h2><span class="n">{{ roman[loop.index0] }}</span>{{ s.heading | smart }}</h2>
+    <div>
+      {% for p in s.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+      {% if s.image %}<div class="ph"><img src="{{ s.image }}" alt="{{ s.image_alt }}"></div>{% endif %}
+    </div>
+  </div></section>
+  {% endfor %}
+
+  {% if how.band_image %}<div class="band"><img src="{{ how.band_image }}" alt=""></div>{% endif %}
+  <section class="sec alt how-sec"><div class="wrap how">
+    <div class="pt"><img src="{{ how.portrait }}" alt="{{ how.portrait_alt }}"></div>
+    <div>
+      <h2><span class="n">{{ roman[sections.sections.length] }}</span>{{ how.heading | smart }}</h2>
+      {% for p in how.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+    </div>
+  </div></section>
+
+  <section class="talk" id="talk"><div class="wrap talk__g">
+    <div>
+      <h2>{{ contact.heading | smart }}</h2>
+      <p>{{ contact.text | smart }}</p>
+      <p class="dc"><a href="tel:+1{{ contact.phone | replace('.', '') }}">{{ contact.phone }}</a><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+    </div>
+    {% if contact.show_form %}
+    <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" data-form
+      data-sending="{{ contact.sending }}" data-sent="{{ contact.sent }}" data-failed="{{ contact.failed }}">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>NAME<input name="name" autocomplete="name" required></label>
+      <label>EMAIL<input type="email" name="email" autocomplete="email" required></label>
+      <label>MESSAGE<textarea name="message" rows="5" required></textarea></label>
+      <div><button class="btn" type="submit">SEND</button></div>
+      <p class="status" role="status" aria-live="polite" data-form-status></p>
+    </form>
+    {% endif %}
+  </div></section>
+</main>
+{% include "footer.njk" %}

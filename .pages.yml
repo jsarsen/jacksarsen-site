@@ -1,0 +1,146 @@
+media:
+  input: src/images
+  output: /images
+
+content:
+  - name: hero
+    label: Opening
+    type: file
+    path: src/_data/hero.yml
+    format: yaml
+    fields:
+      - name: practice
+        label: Line above the title
+        type: string
+      - name: title
+        label: Title
+        type: string
+      - name: image
+        label: Opening photo
+        type: image
+        description: Full-screen picture behind the title. Use a wide image at least 1650 pixels across.
+      - name: image_alt
+        label: Opening photo description
+        type: string
+        description: One sentence describing the picture, for screen readers.
+      - name: button
+        label: Button at the top of the page
+        type: string
+
+  - name: intro
+    label: Introduction
+    type: file
+    path: src/_data/intro.yml
+    format: yaml
+    fields:
+      - name: lead
+        label: First paragraph (set large)
+        type: text
+      - name: paragraphs
+        label: Paragraphs below it
+        type: text
+        list: true
+
+  - name: sections
+    label: Sections
+    type: file
+    path: src/_data/sections.yml
+    format: yaml
+    fields:
+      - name: sections
+        label: Sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{heading}"
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: paragraphs
+            label: Paragraphs
+            type: text
+            list: true
+          - name: image
+            label: Photo (optional)
+            type: image
+          - name: image_alt
+            label: Photo description
+            type: string
+
+  - name: how
+    label: How Jack works with you
+    type: file
+    path: src/_data/how.yml
+    format: yaml
+    fields:
+      - name: band_image
+        label: Wide photo above this section
+        type: image
+      - name: heading
+        label: Heading
+        type: string
+      - name: portrait
+        label: Portrait
+        type: image
+      - name: portrait_alt
+        label: Portrait description
+        type: string
+      - name: paragraphs
+        label: Paragraphs
+        type: text
+        list: true
+
+  - name: contact
+    label: Talk with Jack
+    type: file
+    path: src/_data/contact.yml
+    format: yaml
+    fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: text
+      - name: phone
+        label: Phone
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: show_form
+        label: Show the contact form
+        type: boolean
+      - name: sending
+        label: Message while the form sends
+        type: string
+      - name: sent
+        label: Message after the form sends
+        type: string
+      - name: failed
+        label: Message if the form fails
+        type: string
+
+  - name: site
+    label: Site settings
+    type: file
+    path: src/_data/site.yml
+    format: yaml
+    fields:
+      - name: title
+        label: Site title
+        type: string
+      - name: description
+        label: Description for search results
+        type: text
+      - name: url
+        label: Web address
+        type: string
+      - name: share_image
+        label: Picture shown when the link is shared
+        type: image
+      - name: share_image_alt
+        label: Share picture description
+        type: string

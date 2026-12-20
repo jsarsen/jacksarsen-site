@@ -1,0 +1,12 @@
+---
+layout: base.njk
+permalink: /thanks/
+pageTitle: Message sent
+bodyClass: simple-page
+eleventyExcludeFromCollections: true
+---
+<main class="simple" id="main">
+  <h1>{{ contact.sent }}</h1>
+  <p><a class="btn" href="/">{{ site.title | upper }}</a></p>
+</main>
+{% include "footer.njk" %}
