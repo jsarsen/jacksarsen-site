@@ -16,17 +16,20 @@ permalink: /
 </header>
 
 <main id="main">
-  <section class="intro"><div class="wrap">
-    <p class="lead">{{ intro.lead | smart }}</p>
-    <div class="intro__two">
+  <section class="intro"><div class="wrap intro__g">
+    <div>
+      <p class="lead">{{ intro.lead | smart }}</p>
       {% for p in intro.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+      {% if intro.statement %}<p class="statement">{{ intro.statement | smart }}</p>{% endif %}
+      {% if intro.after_statement %}<p>{{ intro.after_statement | smart }}</p>{% endif %}
     </div>
+    {% if intro.portrait %}<div class="pt"><img src="{{ intro.portrait }}" alt="{{ intro.portrait_alt }}"></div>{% endif %}
   </div></section>
 
   {% set roman = ["I","II","III","IV","V","VI","VII","VIII","IX","X"] %}
   {% for s in sections.sections %}
   <section class="sec{% if loop.index is even %} alt{% endif %}"><div class="wrap ed">
-    <h2><span class="n">{{ roman[loop.index0] }}</span>{{ s.heading | smart }}</h2>
+    <h2><span class="n">{{ roman[loop.index0] }}</span> {{ s.heading | smart }}</h2>
     <div>
       {% for p in s.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
       {% if s.image %}<div class="ph"><img src="{{ s.image }}" alt="{{ s.image_alt }}"></div>{% endif %}
@@ -35,13 +38,21 @@ permalink: /
   {% endfor %}
 
   {% if how.band_image %}<div class="band"><img src="{{ how.band_image }}" alt=""></div>{% endif %}
-  <section class="sec alt how-sec"><div class="wrap how">
-    <div class="pt"><img src="{{ how.portrait }}" alt="{{ how.portrait_alt }}"></div>
+  <section class="sec alt how-sec"><div class="wrap ed">
+    <h2><span class="n">{{ roman[sections.sections.length] }}</span> {{ how.heading | smart }}</h2>
     <div>
-      <h2><span class="n">{{ roman[sections.sections.length] }}</span>{{ how.heading | smart }}</h2>
       {% for p in how.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
     </div>
   </div></section>
+
+  {% if growth.heading %}
+  <section class="sec"><div class="wrap ed">
+    <h2><span class="n">{{ roman[sections.sections.length + 1] }}</span> {{ growth.heading | smart }}</h2>
+    <div>
+      {% for p in growth.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+    </div>
+  </div></section>
+  {% endif %}
 
   <section class="talk" id="talk"><div class="wrap talk__g">
     <div>

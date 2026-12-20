@@ -40,6 +40,18 @@ content:
         label: Paragraphs below it
         type: text
         list: true
+      - name: statement
+        label: Line set in larger type
+        type: text
+      - name: after_statement
+        label: Paragraph after the larger line
+        type: text
+      - name: portrait
+        label: Portrait
+        type: image
+      - name: portrait_alt
+        label: Portrait description
+        type: string
 
   - name: sections
     label: Sections
@@ -81,11 +93,19 @@ content:
       - name: heading
         label: Heading
         type: string
-      - name: portrait
-        label: Portrait
-        type: image
-      - name: portrait_alt
-        label: Portrait description
+      - name: paragraphs
+        label: Paragraphs
+        type: text
+        list: true
+
+  - name: growth
+    label: The Growth Reset
+    type: file
+    path: src/_data/growth.yml
+    format: yaml
+    fields:
+      - name: heading
+        label: Heading
         type: string
       - name: paragraphs
         label: Paragraphs
