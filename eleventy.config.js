@@ -30,10 +30,10 @@ export default function (eleventyConfig) {
   // time, so images uploaded through Pages CMS stay light on phones.
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
     formats: ["avif", "webp", "jpeg"],
-    widths: [480, 800, 1200, 1650],
-    sharpJpegOptions: { quality: 78, progressive: true },
-    sharpWebpOptions: { quality: 74 },
-    sharpAvifOptions: { quality: 52 },
+    widths: [480, 800, 1200, 1650, 2000, 2576],
+    sharpJpegOptions: { quality: 82, progressive: true },
+    sharpWebpOptions: { quality: 80 },
+    sharpAvifOptions: { quality: 60 },
     htmlOptions: {
       imgAttributes: { loading: "lazy", decoding: "async" },
     },
