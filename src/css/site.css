@@ -13,6 +13,7 @@ p{margin:0 0 18px;color:var(--soft)}
 .btn{display:inline-block;font:400 12px/1 Cinzel,serif;letter-spacing:.2em;color:var(--gold);border:1px solid var(--gold);padding:15px 26px;text-decoration:none;background:none;cursor:pointer}
 .btn:hover,.btn:focus-visible{background:var(--gold);color:var(--bg)}
 .btn:disabled{opacity:.6}
+.cta{margin:34px 0 0}
 .n{display:block;font:400 12px Cinzel,serif;letter-spacing:.3em;color:var(--gold);margin-bottom:18px}
 
 .top{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 28px;transition:background .3s}

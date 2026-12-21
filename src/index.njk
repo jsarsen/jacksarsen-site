@@ -22,6 +22,7 @@ permalink: /
       {% for p in intro.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
       {% if intro.statement %}<p class="statement">{{ intro.statement | smart }}</p>{% endif %}
       {% if intro.after_statement %}<p>{{ intro.after_statement | smart }}</p>{% endif %}
+      {% if intro.button %}<p class="cta"><a class="btn" href="#talk">{{ hero.button | upper }}</a></p>{% endif %}
     </div>
     {% if intro.portrait %}<div class="pt"><img src="{{ intro.portrait }}" alt="{{ intro.portrait_alt }}"></div>{% endif %}
   </div></section>
@@ -32,6 +33,7 @@ permalink: /
     <h2><span class="n">{{ roman[loop.index0] }}</span> {{ s.heading | smart }}</h2>
     <div>
       {% for p in s.paragraphs %}<p>{{ p | smart }}</p>{% endfor %}
+      {% if s.button %}<p class="cta"><a class="btn" href="#talk">{{ hero.button | upper }}</a></p>{% endif %}
       {% if s.image %}<div class="ph"><img src="{{ s.image }}" alt="{{ s.image_alt }}"></div>{% endif %}
     </div>
   </div></section>

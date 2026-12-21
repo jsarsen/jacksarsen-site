@@ -46,6 +46,9 @@ content:
       - name: after_statement
         label: Paragraph after the larger line
         type: text
+      - name: button
+        label: Show the Talk with Jack button under the introduction
+        type: boolean
       - name: portrait
         label: Portrait
         type: image
@@ -80,9 +83,12 @@ content:
           - name: image_alt
             label: Photo description
             type: string
+          - name: button
+            label: Show the Talk with Jack button under this section
+            type: boolean
 
   - name: how
-    label: How Jack works with you
+    label: How we'd work together
     type: file
     path: src/_data/how.yml
     format: yaml
@@ -99,7 +105,7 @@ content:
         list: true
 
   - name: growth
-    label: The Growth Reset
+    label: Extra section after How we'd work together (leave the heading empty to hide it)
     type: file
     path: src/_data/growth.yml
     format: yaml

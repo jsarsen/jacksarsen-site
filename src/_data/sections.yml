@@ -1,33 +1,39 @@
 sections:
-  - heading: Where to invest for growth
+  - heading: Where to invest
     paragraphs:
       - >-
-        Before you add people or increase spending, Jack helps you determine what’s limiting growth. If demand has shifted, it may be time to rethink your offer. If the market is growing without you, the more important question is how to reach the clients you’re missing.
+        Before you add people or increase spending, I want to know what’s limiting growth. If demand has shifted, it may be time to rethink your offer. If the market is growing without you, the more important question is how to reach the clients you’re missing.
       - >-
-        He looks at where your profits come from, what it costs to win and serve your clients and how much room you have to grow with them. He weighs that potential against the investment required to introduce a new product or enter another market. Before you commit to either, he works with you on what it will cost to reach the market and how quickly sales can grow.
+        I look at where your profits come from, what it costs to win and serve your clients and how much room you have to grow with them. I weigh that against what it would take to introduce a new product or enter another market. Two opportunities can make financial sense and still compete for the same people, so part of my job is helping you decide which comes first and what to set aside so your team can deliver.
       - >-
-        Jack can lead the commercial side of a launch from the outset. He currently does that work for an independent venture, overseeing market development and partner selection.
-      - >-
-        Two opportunities can make financial sense and still compete for the same people. He helps you decide which deserves priority and what to set aside so your team can deliver.
+        When you launch something new, I can lead the commercial side from the outset. I’m doing that now for an independent venture, where I oversee market development and partner selection.
     image: ""
     image_alt: ""
-  - heading: Why clients choose you
+    button: false
+  - heading: Why your clients choose you
     paragraphs:
       - >-
         Your best clients have had years to learn what sets your business apart. A prospective client has to make that judgment before you’ve done a day’s work together.
       - >-
-        Jack spent a decade at Ogilvy, Bates and Grey working on AT&T International, Pfizer’s direct-to-consumer launch of Lipitor and Chase Card Services, and he brings that experience to the way you position your business. In conversations with your clients, he looks for the difference between what first earned their confidence and what’s kept their business. Often, the very thing they value most is the hardest for a prospective client to see.
+        So I talk with your clients. I’m listening for the difference between what first earned their confidence and what has kept their business. Often, the thing they value most is the hardest for a prospective client to see.
     image: /images/gold-chess-king.jpg
     image_alt: A gold chess king on a dark board.
-  - heading: Reaching new clients and the return on your investment
+    button: false
+  - heading: How you reach new clients
     paragraphs:
       - >-
-        Jack works with sales to identify the accounts worth pursuing and with marketing to give those buyers a reason to meet with you. If buyers already rely on a trusted advisor, building a partnership with that firm may do more to open the market than expanding your sales force.
+        I work with your sales leaders to identify the accounts worth pursuing, and with marketing to give those buyers a reason to meet with you. If buyers already rely on a trusted advisor, a partnership with that firm may do more to open the market than a bigger sales force. Executive programs and webinars can be part of the plan too, because they let potential clients meet your people and judge their expertise firsthand.
       - >-
-        At Gartner, he created summits and regional events to reach prospective clients. He draws on that experience to make executive programs and webinars part of your plan for winning new business, so potential clients can meet your people and judge their expertise firsthand.
-      - >-
-        At Wolters Kluwer, he managed the digital sales P&L and used analytics and automation to align sales and marketing around revenue and profitability. For each channel, he looks at how many qualified opportunities you generate, how many you win and the revenue and margins they produce. You can see where to invest more and where to pull back.
-      - >-
-        He applies the same thinking to investments in AI. A practical place to start is the work your sales team does before a client meeting. He helps identify which research and preparation AI can handle and how much selling time that would give back to your team.
+        For each channel, I look at how many qualified opportunities you generate, how many you win and the revenue and margins they produce, so you can see where to invest more and where to pull back. I apply the same test to AI. A practical place to start is the work your sales team does before a client meeting: which research and preparation AI can handle, and how much selling time that gives back.
     image: ""
     image_alt: ""
+    button: false
+  - heading: My background
+    paragraphs:
+      - >-
+        I spent a decade at Ogilvy, Bates and Grey, working on AT&T International, Pfizer’s direct-to-consumer launch of Lipitor and Chase Card Services. At Gartner, I created summits and regional events to reach prospective clients. At Wolters Kluwer, I managed the digital sales P&L and used analytics and automation to align sales and marketing around revenue and profitability. At National Prescription Administrators, I coordinated integration across 13 divisions before the company’s acquisition by Express Scripts.
+      - >-
+        I’ve grown businesses for the companies I worked for, and I’ve built one of my own in luxury real estate.
+    image: ""
+    image_alt: ""
+    button: true
