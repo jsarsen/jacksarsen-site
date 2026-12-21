@@ -21,3 +21,28 @@
   for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# sarsenadvisors.com sends visitors to jacksarsen.com
+[[redirects]]
+  from = "https://sarsenadvisors.com/*"
+  to = "https://jacksarsen.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.sarsenadvisors.com/*"
+  to = "https://jacksarsen.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://sarsenadvisors.com/*"
+  to = "https://jacksarsen.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.sarsenadvisors.com/*"
+  to = "https://jacksarsen.com/:splat"
+  status = 301
+  force = true
