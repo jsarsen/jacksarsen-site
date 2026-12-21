@@ -56,6 +56,27 @@ content:
         label: Portrait description
         type: string
 
+  - name: brings
+    label: What I bring to your business
+    type: file
+    path: src/_data/brings.yml
+    format: yaml
+    fields:
+      - name: heading
+        label: Heading (leave empty to hide this block)
+        type: string
+      - name: items
+        label: Items
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: text
+            label: Text
+            type: text
+
   - name: sections
     label: Sections
     type: file

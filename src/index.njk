@@ -27,6 +27,18 @@ permalink: /
     {% if intro.portrait %}<div class="pt"><img src="{{ intro.portrait }}" alt="{{ intro.portrait_alt }}"></div>{% endif %}
   </div></section>
 
+  {% if brings.heading %}
+  <section class="sec alt brings"><div class="wrap">
+    <h2>{{ brings.heading | smart }}</h2>
+    <div class="brings__g">
+      {% for b in brings.items %}<div class="bring">
+        <h3>{{ b.title | smart }}</h3>
+        <p>{{ b.text | smart }}</p>
+      </div>{% endfor %}
+    </div>
+  </div></section>
+  {% endif %}
+
   {% set roman = ["I","II","III","IV","V","VI","VII","VIII","IX","X"] %}
   {% for s in sections.sections %}
   <section class="sec{% if loop.index is even %} alt{% endif %}"><div class="wrap ed">
